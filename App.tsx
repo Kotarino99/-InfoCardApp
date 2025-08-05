@@ -36,14 +36,14 @@ export default function App() {
 </View>
 
 
-<Image source={{ uriImage:'https://i0.wp.com/www.dailymaverick.co.za/wp-content/uploads/2025/06/TL_2410816.jpg?w=1440&quality=89&ssl=1'}} style={styles.onlineImage} />
+<Image source={{ uri:'https://i0.wp.com/www.dailymaverick.co.za/wp-content/uploads/2025/06/TL_2410816.jpg?w=1440&quality=89&ssl=1'}} style={styles.onlineImage} />
 
 
 <Text style={styles.extra}>Proteas Mens Team</Text>
 <Text style={styles.extra}>Barcelona (ESP) </Text>
 <Text style={styles.extra}>Manchester United(ENG)</Text>
 <Text style={styles.extra}>LA Lakers(USA)</Text>
-<Text style={styles.extra}>Cleveland Brown(USA)</Text>
+<Text style={styles.extra}>NY Knicks(USA)</Text>
 
 <Text style={styles.extra}>Old Trafford is my Favorite Stadium to Visit(ENG)</Text>
 
